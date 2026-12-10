@@ -1,0 +1,5 @@
+set_property -dict { PACKAGE_PIN E3  IOSTANDARD LVCMOS33 } [get_ports {CLK100MHZ}]
+create_clock -add -name sys_clk_pin -period 10.000 -waveform {0.000 5.000} [get_ports {CLK100MHZ}]
+set_property -dict { PACKAGE_PIN C12 IOSTANDARD LVCMOS33 } [get_ports {CPU_RESETN}]
+set_property -dict { PACKAGE_PIN D4  IOSTANDARD LVCMOS33 } [get_ports {UART_RXD_OUT}]
+set_property -dict { PACKAGE_PIN H17 IOSTANDARD LVCMOS33 } [get_ports {LED[0]}]
